@@ -121,3 +121,5 @@ print('SQLite tables:', len(db.get_usable_table_names()))
 "
 
 echo "Setup complete! Open langchain_sql.ipynb and select the 'Python (langchain-sql)' (.venv) kernel."
+nano setup.sh
+
